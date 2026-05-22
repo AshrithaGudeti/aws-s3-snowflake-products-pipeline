@@ -1,0 +1,36 @@
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Local data files
+*.csv
+*.json
+*.parquet
+data/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NOTE: NEVER commit AWS access keys, Snowflake passwords, or any credentials.
+# Use environment variables or a secrets manager for sensitive values.

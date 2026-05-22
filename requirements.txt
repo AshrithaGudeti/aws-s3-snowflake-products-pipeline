@@ -1,0 +1,11 @@
+# Requirements
+#
+# This project is a pure SQL pipeline — no Python dependencies are required
+# for the core data pipeline.
+#
+# If you add Python utilities in the future (e.g., for monitoring, alerting,
+# or data quality checks), add dependencies here.
+#
+# Example (not currently needed):
+# snowflake-connector-python>=3.0.0
+# boto3>=1.28.0
